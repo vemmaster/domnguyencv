@@ -9,7 +9,7 @@
 <title>Nguyen Thien Huu — CV</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet" />
 <style>
   :root {
     --paper: #fdfcf9;
@@ -72,7 +72,7 @@
     margin: 0;
     background: var(--desk);
     color: var(--ink);
-    font-family: "Geist", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Be Vietnam Pro", "Helvetica Neue", Arial, sans-serif;
     font-size: 16px;
     line-height: 1.55;
   }
@@ -80,55 +80,55 @@
   [hidden] { display: none !important; }
 
   /* ---------- Per-language typefaces ----------
-     EN: Geist Sans · VI: Geist Sans · JP: Japanese Gothic
+     EN: Be Vietnam Pro · VI: Be Vietnam Pro · JP: Japanese Gothic
      (Zen Kaku Gothic New + native Gothic faces).
      The html[lang] rules follow the active language (set by the
      switcher) so the chrome — buttons and menus — matches the
      CV on screen; the #view-* rules pin each version's pages even
      while hidden, and for print. */
   html[lang="en"] body {
-    font-family: "Geist", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Be Vietnam Pro", "Helvetica Neue", Arial, sans-serif;
   }
   html[lang="vi"] body {
-    font-family: "Geist", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Be Vietnam Pro", "Helvetica Neue", Arial, sans-serif;
   }
   html[lang="ja"] body {
     font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", YuGothic, "Noto Sans JP", "Noto Sans CJK JP", Meiryo, sans-serif;
   }
-  /* English — Geist Sans throughout the CV pages */
+  /* English — Be Vietnam Pro throughout the CV pages */
   #view-en .page {
-    font-family: "Geist", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Be Vietnam Pro", "Helvetica Neue", Arial, sans-serif;
     font-size: 11px;
   }
   #view-en .name {
-    font-family: "Geist", sans-serif;
+    font-family: "Be Vietnam Pro", sans-serif;
     font-weight: 900;
     letter-spacing: -0.5px;
   }
   #view-en .result .num {
-    font-family: "Geist Mono", monospace;
+    font-family: "Be Vietnam Pro", sans-serif;
     font-weight: 700;
     letter-spacing: -0.3px;
   }
   #view-en .role { letter-spacing: 1.6px; }
-  /* Vietnamese — Geist Sans throughout the CV pages */
+  /* Vietnamese — Be Vietnam Pro throughout the CV pages */
   #view-vi .page {
-    font-family: "Geist", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Be Vietnam Pro", "Helvetica Neue", Arial, sans-serif;
   }
   #view-vi .name {
-    font-family: "Geist", sans-serif;
+    font-family: "Be Vietnam Pro", sans-serif;
     font-weight: 900;
     letter-spacing: -0.5px;
   }
   #view-vi .result .num {
-    font-family: "Geist Mono", monospace;
+    font-family: "Be Vietnam Pro", sans-serif;
     font-weight: 700;
     letter-spacing: -0.3px;
   }
   /* Vietnamese restaurant edition — same rirekisho pages as the
-     Japanese version, set in Geist Sans (see .page.rv below). */
+     Japanese version, set in Be Vietnam Pro (see .page.rv below). */
   #view-vinh .page {
-    font-family: "Geist", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Be Vietnam Pro", "Helvetica Neue", Arial, sans-serif;
   }
 
   /* ---------- Navbar ----------
@@ -167,7 +167,7 @@
   }
   .brand-name .brand-slash { color: var(--accent); }
   .brand-note {
-    font-family: "Geist Mono", monospace;
+    font-family: "Be Vietnam Pro", sans-serif;
     font-size: 10px;
     letter-spacing: 1.6px;
     text-transform: uppercase;
@@ -202,7 +202,8 @@
   /* The Japanese labels are the longest; set them a touch smaller. */
   html[lang="ja"] .nav-dl { font-size: 11.5px; letter-spacing: 0.4px; }
   html[lang="ja"] .nav-pf { font-size: 10.5px; letter-spacing: 0.4px; padding-left: 8px; padding-right: 8px; }
-  .btn:focus-visible, .version-select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .btn:focus-visible, .version-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .version-list [role="option"]:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
 
   /* ---------- Version menu ---------- */
   .version-menu {
@@ -212,7 +213,7 @@
     min-width: 0;
   }
   .version-label {
-    font-family: "Geist Mono", monospace;
+    font-family: "Be Vietnam Pro", sans-serif;
     font-size: 10.5px;
     font-weight: 700;
     letter-spacing: 1.6px;
@@ -220,7 +221,17 @@
     color: var(--ink-3);
     white-space: nowrap;
   }
-  .version-select {
+  /* Custom version menu — a styled button + list, NOT the native
+     <select>: the browser's own dropdown popup ignores the site
+     design. Square corners, hairline border, accent for the
+     selected item — same editorial toolbar language. */
+  .version-dropdown { position: relative; min-width: 0; }
+  .version-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
     min-height: 42px;
     max-width: 290px;
     padding: 9px 10px;
@@ -233,7 +244,39 @@
     border: 1.5px solid var(--btn-ink);
     border-radius: 0;
     cursor: pointer;
+    white-space: nowrap;
   }
+  .version-btn .version-chev { color: var(--accent); font-size: 13px; line-height: 1; transition: transform 0.2s; }
+  .version-btn[aria-expanded="true"] .version-chev { transform: rotate(180deg); }
+  .version-list {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    min-width: 100%;
+    margin: 0;
+    padding: 4px;
+    list-style: none;
+    background: var(--desk);
+    border: 1.5px solid var(--btn-ink);
+    border-radius: 0;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+    z-index: 60;
+  }
+  .version-list [role="option"] {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: var(--ink);
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .version-list [role="option"]:hover { background: var(--rule); }
+  .version-list [role="option"][aria-selected="true"] { color: var(--accent); }
+  .version-list [role="option"][aria-selected="true"]::before { content: "\2713"; }
 
   /* ---------- A4 pages ---------- */
   .pages { padding-bottom: 12px; }
@@ -280,7 +323,7 @@
   h2 .cont { color: var(--ink-3); font-weight: 600; }
 
   .name {
-    font-family: "Geist", sans-serif;
+    font-family: "Be Vietnam Pro", sans-serif;
     font-weight: 800;
     font-size: clamp(34px, 7vw, 50px);
     line-height: 0.98;
@@ -338,7 +381,7 @@
   }
   .result { border-top: 3px solid var(--rule-strong); padding-top: 10px; }
   .result .num {
-    font-family: "Geist Mono", monospace;
+    font-family: "Be Vietnam Pro", sans-serif;
     font-weight: 600;
     font-size: 20px;
     line-height: 1.15;
@@ -360,7 +403,7 @@
   }
   .job-title { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; }
   .job-co { font-size: 13.5px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.8px; white-space: nowrap; }
-  .job-date { font-family: "Geist Mono", monospace; font-size: 11.5px; color: var(--ink-3); letter-spacing: 1.4px; text-transform: uppercase; margin-top: 1px; }
+  .job-date { font-family: "Be Vietnam Pro", sans-serif; font-size: 11.5px; color: var(--ink-3); letter-spacing: 1.4px; text-transform: uppercase; margin-top: 1px; }
 
   .skill-row {
     display: flex;
@@ -584,10 +627,10 @@
 
   /* ---------- Vietnamese rirekisho (restaurant edition) ----------
      Reuses the .jp table layout; these rules swap the Japanese
-     Gothic stack for Geist Sans and reset the wide kanji
+     Gothic stack for Be Vietnam Pro and reset the wide kanji
      letter-spacing on the titles. */
   .page.rv {
-    font-family: "Geist", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Be Vietnam Pro", "Helvetica Neue", Arial, sans-serif;
     font-size: 10.5px;
     line-height: 1.37;
     padding-top: 20px;
@@ -627,7 +670,9 @@
     .nav-dl { order: 2; flex: 0 0 auto; min-width: 0; }
     .version-menu { order: 3; flex: 1 1 auto; min-width: 0; }
     .version-label { display: none; }
-    .version-select { min-height: 40px; flex: 1 1 auto; min-width: 0; max-width: none; font-size: 11px; padding: 8px 6px; }
+    .version-dropdown { flex: 1 1 auto; min-width: 0; }
+    .version-btn { min-height: 40px; max-width: none; font-size: 11px; padding: 8px 6px; }
+    .version-list [role="option"] { font-size: 11px; padding: 9px 8px; }
     .nav-pf { order: 4; flex: 0 0 auto; font-size: 10.5px; }
     .btn-theme { order: 5; flex: 0 0 40px; }
     .results { grid-template-columns: 1fr; gap: 20px; }
@@ -679,13 +724,19 @@
       <span class="brand-note">2-page &middot; print-ready</span>
     </div>
     <div class="version-menu">
-      <label class="version-label" for="version-select">CV version</label>
-      <select class="version-select" id="version-select" aria-label="CV version">
-        <option value="en">English &middot; AI &amp; Growth</option>
-        <option value="vi">Ti&#7871;ng Vi&#7879;t &middot; Marketing</option>
-        <option value="vinh">Ti&#7871;ng Vi&#7879;t &middot; Qu&#7843;n l&yacute; nh&agrave; h&agrave;ng Nh&#7853;t</option>
-        <option value="jp">&#26085;&#26412;&#35486;</option>
-      </select>
+      <span class="version-label" id="version-label">CV version</span>
+      <div class="version-dropdown" id="version-dropdown">
+        <button class="version-btn" id="version-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="version-label version-btn-text">
+          <span id="version-btn-text">English &middot; AI &amp; Growth</span>
+          <span class="version-chev" aria-hidden="true">&#9662;</span>
+        </button>
+        <ul class="version-list" id="version-list" role="listbox" aria-label="CV version" hidden>
+          <li role="option" data-value="en" aria-selected="true">English &middot; AI &amp; Growth</li>
+          <li role="option" data-value="vi" aria-selected="false">Ti&#7871;ng Vi&#7879;t &middot; Marketing</li>
+          <li role="option" data-value="vinh" aria-selected="false">Ti&#7871;ng Vi&#7879;t &middot; Qu&#7843;n l&yacute; nh&agrave; h&agrave;ng Nh&#7853;t</li>
+          <li role="option" data-value="jp" aria-selected="false">&#26085;&#26412;&#35486;</li>
+        </ul>
+      </div>
     </div>
     <a class="btn btn-ghost nav-pf" href="https://dommakes.com" target="_blank" rel="noopener">
       <span id="pf-label">Portfolio</span> <span aria-hidden="true">&#8599;</span>
@@ -1440,7 +1491,33 @@
   var dlBtn = document.getElementById('dl-btn');
   var dlLabel = document.getElementById('dl-label');
   var pfLabel = document.getElementById('pf-label');
-  var versionSelect = document.getElementById('version-select');
+  var versionBtn = document.getElementById('version-btn');
+  var versionList = document.getElementById('version-list');
+  var versionBtnText = document.getElementById('version-btn-text');
+  var versionOptions = versionList ? versionList.querySelectorAll('[role="option"]') : [];
+  var versionLabels = {};
+  for (var vli = 0; vli < versionOptions.length; vli++) {
+    versionLabels[versionOptions[vli].getAttribute('data-value')] = versionOptions[vli].textContent;
+  }
+  /* Sync the custom menu with the active language: button label +
+     which option carries the check. Called from setLang. */
+  function syncVersionMenu() {
+    if (versionBtnText) versionBtnText.textContent = versionLabels[lang] || versionLabels.en;
+    for (var svi = 0; svi < versionOptions.length; svi++) {
+      versionOptions[svi].setAttribute('aria-selected', versionOptions[svi].getAttribute('data-value') === lang ? 'true' : 'false');
+    }
+  }
+  function closeVersionMenu(focusBtn) {
+    if (!versionList || versionList.hidden) return;
+    versionList.hidden = true;
+    if (versionBtn) versionBtn.setAttribute('aria-expanded', 'false');
+    if (focusBtn && versionBtn) versionBtn.focus();
+  }
+  function openVersionMenu() {
+    if (!versionList) return;
+    versionList.hidden = false;
+    if (versionBtn) versionBtn.setAttribute('aria-expanded', 'true');
+  }
   var views = {
     en: document.getElementById('view-en'),
     vi: document.getElementById('view-vi'),
@@ -1470,7 +1547,7 @@
     var L = I18N[lang];
     root.setAttribute('lang', L.htmlLang);
     for (var k in views) { if (views[k]) views[k].hidden = (k !== lang); }
-    if (versionSelect) versionSelect.value = lang;
+    syncVersionMenu();
     if (dlBtn) { dlBtn.setAttribute('href', L.pdf); dlBtn.setAttribute('download', L.pdfName); }
     if (dlLabel) dlLabel.textContent = L.dl;
     if (pfLabel) pfLabel.textContent = L.pf;
@@ -1478,9 +1555,57 @@
     renderTheme();
     syncHash();
   }
-  if (versionSelect) {
-    versionSelect.addEventListener('change', function () { setLang(this.value); });
+  /* Custom menu behaviour: button toggles, options select, Escape /
+     outside click closes, arrows move between options. */
+  if (versionBtn) {
+    versionBtn.addEventListener('click', function () {
+      if (versionList && versionList.hidden) openVersionMenu();
+      else closeVersionMenu(false);
+    });
+    versionBtn.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown' || e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openVersionMenu();
+        if (versionOptions.length) versionOptions[0].focus();
+      }
+    });
   }
+  for (var oi = 0; oi < versionOptions.length; oi++) {
+    (function (opt) {
+      opt.tabIndex = -1;
+      opt.addEventListener('click', function () {
+        setLang(opt.getAttribute('data-value'));
+        closeVersionMenu(true);
+      });
+      opt.addEventListener('keydown', function (e) {
+        var idx = Array.prototype.indexOf.call(versionOptions, opt);
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          setLang(opt.getAttribute('data-value'));
+          closeVersionMenu(true);
+        } else if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          versionOptions[(idx + 1) % versionOptions.length].focus();
+        } else if (e.key === 'ArrowUp') {
+          e.preventDefault();
+          versionOptions[(idx - 1 + versionOptions.length) % versionOptions.length].focus();
+        } else if (e.key === 'Escape') {
+          e.preventDefault();
+          closeVersionMenu(true);
+        } else if (e.key === 'Tab') {
+          closeVersionMenu(false);
+        }
+      });
+    })(versionOptions[oi]);
+  }
+  document.addEventListener('click', function (e) {
+    if (versionList && !versionList.hidden && versionBtn && !versionBtn.contains(e.target) && !versionList.contains(e.target)) {
+      closeVersionMenu(false);
+    }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeVersionMenu(false);
+  });
 
   /* ---------- Spoiler reveal (contact values stay out of the HTML) ---------- */
   function cxDec(s) {
