@@ -9,7 +9,7 @@
 <title>Nguyen Thien Huu — CV</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet" />
 <style>
   :root {
     --paper: #fdfcf9;
@@ -72,7 +72,7 @@
     margin: 0;
     background: var(--desk);
     color: var(--ink);
-    font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Geist", "Helvetica Neue", Arial, sans-serif;
     font-size: 16px;
     line-height: 1.55;
   }
@@ -80,55 +80,55 @@
   [hidden] { display: none !important; }
 
   /* ---------- Per-language typefaces ----------
-     EN: Be Vietnam Pro · VI: Be Vietnam Pro · JP: Japanese Gothic
+     EN: Geist Sans · VI: Geist Sans · JP: Japanese Gothic
      (Zen Kaku Gothic New + native Gothic faces).
      The html[lang] rules follow the active language (set by the
      switcher) so the chrome — buttons, hint, dialogs — matches the
      CV on screen; the #view-* rules pin each version's pages even
      while hidden, and for print. */
   html[lang="en"] body {
-    font-family: "Be Vietnam Pro", "Archivo", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Geist", "Helvetica Neue", Arial, sans-serif;
   }
   html[lang="vi"] body {
-    font-family: "Be Vietnam Pro", "Archivo", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Geist", "Helvetica Neue", Arial, sans-serif;
   }
   html[lang="ja"] body {
     font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", YuGothic, "Noto Sans JP", "Noto Sans CJK JP", Meiryo, sans-serif;
   }
-  /* English — Be Vietnam Pro throughout the CV pages */
+  /* English — Geist Sans throughout the CV pages */
   #view-en .page {
-    font-family: "Be Vietnam Pro", "Archivo", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Geist", "Helvetica Neue", Arial, sans-serif;
     font-size: 11px;
   }
   #view-en .name {
-    font-family: "Be Vietnam Pro", "Archivo", sans-serif;
+    font-family: "Geist", sans-serif;
     font-weight: 900;
     letter-spacing: -0.5px;
   }
   #view-en .result .num {
-    font-family: "Be Vietnam Pro", "Archivo", sans-serif;
+    font-family: "Geist", sans-serif;
     font-weight: 800;
     letter-spacing: -0.3px;
   }
   #view-en .role { letter-spacing: 1.6px; }
-  /* Vietnamese — Be Vietnam Pro throughout the CV pages */
+  /* Vietnamese — Geist Sans throughout the CV pages */
   #view-vi .page {
-    font-family: "Be Vietnam Pro", "Archivo", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Geist", "Helvetica Neue", Arial, sans-serif;
   }
   #view-vi .name {
-    font-family: "Be Vietnam Pro", "Archivo", sans-serif;
+    font-family: "Geist", sans-serif;
     font-weight: 900;
     letter-spacing: -0.5px;
   }
   #view-vi .result .num {
-    font-family: "Be Vietnam Pro", "Archivo", sans-serif;
+    font-family: "Geist", sans-serif;
     font-weight: 800;
     letter-spacing: -0.3px;
   }
   /* Vietnamese restaurant edition — same rirekisho pages as the
-     Japanese version, set in Be Vietnam Pro (see .page.rv below). */
+     Japanese version, set in Geist Sans (see .page.rv below). */
   #view-vinh .page {
-    font-family: "Be Vietnam Pro", "Archivo", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Geist", "Helvetica Neue", Arial, sans-serif;
   }
 
   /* ---------- Navbar ----------
@@ -367,13 +367,13 @@
   h2 .cont { color: var(--ink-3); font-weight: 600; }
 
   .name {
-    font-family: "Anton", "Archivo", sans-serif;
+    font-family: "Geist", sans-serif;
+    font-weight: 800;
     font-size: clamp(34px, 7vw, 50px);
     line-height: 0.98;
     letter-spacing: 0.5px;
     text-transform: uppercase;
     margin: 0;
-    font-weight: 400;
   }
   .role {
     margin-top: 10px;
@@ -425,7 +425,8 @@
   }
   .result { border-top: 3px solid var(--rule-strong); padding-top: 10px; }
   .result .num {
-    font-family: "Anton", "Archivo", sans-serif;
+    font-family: "Geist Mono", monospace;
+    font-weight: 600;
     font-size: 20px;
     line-height: 1.15;
     letter-spacing: 0.3px;
@@ -446,7 +447,7 @@
   }
   .job-title { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; }
   .job-co { font-size: 13.5px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.8px; white-space: nowrap; }
-  .job-date { font-size: 11.5px; color: var(--ink-3); letter-spacing: 1.4px; text-transform: uppercase; margin-top: 1px; }
+  .job-date { font-family: "Geist Mono", monospace; font-size: 11.5px; color: var(--ink-3); letter-spacing: 1.4px; text-transform: uppercase; margin-top: 1px; }
 
   .skill-row {
     display: flex;
@@ -670,10 +671,10 @@
 
   /* ---------- Vietnamese rirekisho (restaurant edition) ----------
      Reuses the .jp table layout; these rules swap the Japanese
-     Gothic stack for Be Vietnam Pro and reset the wide kanji
+     Gothic stack for Geist Sans and reset the wide kanji
      letter-spacing on the titles. */
   .page.rv {
-    font-family: "Be Vietnam Pro", "Archivo", "Helvetica Neue", Arial, sans-serif;
+    font-family: "Geist", "Helvetica Neue", Arial, sans-serif;
     font-size: 10.5px;
     line-height: 1.37;
     padding-top: 20px;
