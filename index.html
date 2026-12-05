@@ -745,6 +745,23 @@
        leading so both pages stay inside A4 with nothing clipped.
        Screen rendering is unaffected. */
     #view-en .page { font-size: 11px; line-height: 1.32; }
+    /* 05/12: same print treatment for the Vietnamese pages, plus
+       print-only spacing tightening everywhere — the closing quote
+       and the Mona note added ~30-60px per page and the pages were
+       already near-full (VI p2 was +16px over before). Screen
+       rendering is unaffected. */
+    #view-vi .page { font-size: 11px; line-height: 1.32; }
+    .page { padding-top: 20px; padding-bottom: 10px; }
+    h2 { margin: 10px 0 6px; padding-bottom: 5px; }
+    .job { margin-bottom: 7px; }
+    .skill-row { padding: 2px 0; }
+    .edu-item { margin-bottom: 4px; }
+    .contact-list .row { padding: 2px 0; }
+    .foot { margin-top: 6px; padding-top: 6px; }
+    .quote { margin-top: 8px; }
+    .jp-h { margin: 11px 0 5px; }
+    .jp-job { margin-bottom: 7px; }
+    table.r { margin-bottom: 8px; }
     .pages { padding: 0; }
     .sheet { margin: 0; }
     .page {
