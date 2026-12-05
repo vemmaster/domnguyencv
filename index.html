@@ -740,7 +740,14 @@
       color-scheme: light;
     }
     .navbar, .actions, .page-tag, .sheet-bar, .sp-hint, .sp-hint-row { display: none; }
-    .spoiler .cx-t, .spoiler .r-photo-img, .spoiler .pt-photo { filter: none; }
+    /* 06/12: contact values MUST be real text in print/PDF. The screen
+       rule ".spoiler.on .cx-t { filter: blur(0) saturate(1) }" (3 classes)
+       outranks this print rule (2 classes), and the 0.9s filter
+       transition is still mid-flight when Chromium captures the PDF —
+       so the values were rasterised into images and TopCV's parser
+       could not read them ("template not supported"). !important +
+       no transition forces plain text in print; screen is unaffected. */
+    .spoiler .cx-t, .spoiler .r-photo-img, .spoiler .pt-photo { filter: none !important; transition: none !important; }
     /* The English pages keep a slightly smaller print size and tighter
        leading so both pages stay inside A4 with nothing clipped.
        Screen rendering is unaffected. */
