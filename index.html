@@ -752,6 +752,15 @@
        leading so both pages stay inside A4 with nothing clipped.
        Screen rendering is unaffected. */
     #view-en .page { font-size: 11px; line-height: 1.32; }
+    /* 09/12 (CV v2 port): EN p2 was +10px over after the v2 text port
+       (longer Skills rows + merged Upower bullet); v1 was already
+       +24px over and clipped the quote + footer in the live PDF.
+       Free ~15px print-only on EN pages via h2 top margin (5 h2s
+       on p2) + quote/foot/job spacing. Screen rendering is unaffected. */
+    #view-en h2 { margin-top: 3px; }
+    #view-en .quote { margin-top: 0; }
+    #view-en .foot { padding-top: 0; }
+    #view-en .job { margin-bottom: 2px; }
     /* 05/12: same print treatment for the Vietnamese pages, plus
        print-only spacing tightening everywhere — the closing quote
        and the Mona note added ~30-60px per page and the pages were
@@ -841,7 +850,7 @@
       <header>
         <h1 class="name">Nguyen<br />Thien Huu</h1>
         <div class="role">Digital Growth Marketer <span class="slash">/</span> Product AI Marketing &amp; Growth</div>
-        <div class="subline">Ho Chi Minh City, Vietnam &middot; 7+ years in digital &amp; social marketing</div>
+        <div class="subline">Ho Chi Minh City, Vietnam &middot; AI-first growth marketer &mdash; hands-on, shipped products live</div>
         <div class="spoiler spoiler-head" data-spoiler role="button" tabindex="0" aria-expanded="false" aria-label="Reveal contact details">
           <div class="contact-bar">
             <span><b>Email</b><span class="cx" data-cx="email">&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;</span></span>
@@ -854,8 +863,8 @@
 
       <section aria-labelledby="s-profile">
         <h2 id="s-profile"><span class="no">01</span>Profile</h2>
-        <p>Digital and social marketing professional with 7+ years of experience growing communities and campaigns across technology, education, F&amp;B and retail &mdash; strategy, content, paid media and cross-channel execution, leading creative teams toward measurable growth.</p>
-        <p>Current focus: applying AI to marketing work &mdash; AI-assisted content production, n8n + Claude automation, and AI product building (three products shipped, live) &mdash; on a hands-on background in design, video and website delivery.</p>
+        <p>Digital growth marketer who ships: cut cost per lead 75% for an F&amp;B ERP product, led creative teams of 5&ndash;8, and built three AI products now live. Work spans technology, education, F&amp;B and retail &mdash; campaign planning, content, paid media and cross-channel execution.</p>
+        <p>Current focus: applying AI to marketing work &mdash; AI-assisted content production, n8n + Claude automation, and AI product building &mdash; on a hands-on background in design, video and website delivery.</p>
       </section>
 
       <section aria-labelledby="s-results">
@@ -863,18 +872,18 @@
         <div class="results">
           <div class="result">
             <div class="num num-cpl">&#8363;200&ndash;300K &rarr; &#8363;40&ndash;80K</div>
-            <div class="lbl">Cost per lead at SEEMT (F&amp;B ERP), 2-month campaign after a 2-week test. Lead = phone number left or form submitted.</div>
+            <div class="lbl">Cost per lead, F&amp;B ERP product, 2-month campaign after a 2-week test. Lead = phone number left or form submitted.</div>
           </div>
           <div class="result">
             <div class="num">445K reach</div>
-            <div class="lbl">Techres (POS app) Facebook ads, Sep 2024: 349K engagements, 232 messaging conversations.</div>
+            <div class="lbl">Restaurant POS app, Meta ads, Sep 2024: 349K engagements, 232 messaging conversations.</div>
           </div>
           <div class="result">
             <div class="num">23.6K pageviews</div>
-            <div class="lbl">Moli game news site, Jul 2020 &mdash; 11.3K users that month; 17.6K page likes by Jun 2020.</div>
+            <div class="lbl">Game news site, Jul 2020 &mdash; 11.3K users that month; 17.6K page likes by Jun 2020.</div>
           </div>
         </div>
-        <div class="src">Sources: platform analytics and ads reports; SEEMT spend cut is company-reported.</div>
+        <div class="src">Sources: platform analytics and ads reports; spend-cut figures are company-reported.</div>
       </section>
 
       <section aria-labelledby="s-experience">
@@ -884,25 +893,24 @@
           <div class="job-head"><span class="job-title">Account Manager</span><span class="job-co">Mona Media</span></div>
           <div class="job-date">Oct 2025 &ndash; Mar 2026</div>
           <ul>
-            <li>Consulted clients on digital and social media strategy aligned with business objectives.</li>
+            <li>Owned client communication, briefs and delivery timelines for accounts across multiple industries.</li>
             <li>Coordinated creative, content and technical teams to deliver campaigns on schedule.</li>
-            <li>Developed content directions and communication plans across multiple industries.</li>
-            <li>After leaving officially (03/2026), continued providing customer-care support for Mona until 11/2026.</li>
+            <li>After leaving in Mar 2026, continued customer-care support for Mona until Nov 2026.</li>
           </ul>
         </article>
 
         <article class="job">
-          <div class="job-head"><span class="job-title">Business Development</span><span class="job-co">Tech Hive Hub</span></div>
-          <div class="job-date">Mar &ndash; Sep 2025</div>
+          <div class="job-head"><span class="job-title">Assistant to Marketing Director</span><span class="job-co">Tech Hive Hub</span></div>
+          <div class="job-date">Mar &ndash; Sep 2025 &middot; B2B marketing projects</div>
           <ul>
-            <li>Assistant to the Marketing Director; led end-to-end B2B marketing projects.</li>
+            <li>Led end-to-end B2B marketing projects as assistant to the Marketing Director.</li>
             <li>Built proposals, sourced pilot clients, tracked budgets / KPIs, coordinated teams and partners.</li>
           </ul>
         </article>
 
         <article class="job">
-          <div class="job-head"><span class="job-title">Marketing Manager</span><span class="job-co">Overate VNTech</span></div>
-          <div class="job-date">2024 &ndash; 2025 &middot; Techres / SEEMT</div>
+          <div class="job-head"><span class="job-title">Marketing Manager</span><span class="job-co">Techres / SEEMT</span></div>
+          <div class="job-date">2024 &ndash; 2025 &middot; POS app &amp; F&amp;B ERP</div>
           <ul>
             <li>Led marketing for Techres (POS app) and SEEMT (F&amp;B ERP); managed the media team, supported the Marketing Director.</li><li>Produced SEO web content for the Techres and SEEMT websites.</li>
             <li>Cut cost per lead from &#8363;200&ndash;300K to &#8363;40&ndash;80K through audience segmentation, offer and pricing tests, and tighter ad optimisation.</li>
@@ -916,7 +924,7 @@
           <div class="job-head"><span class="job-title">Digital Marketing Consultant</span><span class="job-co">Zota Group</span></div>
           <div class="job-date">2022 &ndash; Present &middot; Project-based</div>
           <ul>
-            <li>Digital campaigns across industries: websites, social media, Facebook Ads, SEO.</li>
+            <li>B2B SaaS and multi-industry campaigns: websites, social media, Meta Ads, SEO.</li>
             <li>Branding design and social marketing for Xehub, Zota Group's fleet-management SaaS.</li>
             <li>Past client work includes SeeThai, Eddie's, NamGroup and Smartland.</li>
           </ul>
@@ -938,7 +946,7 @@
           <div class="job-head"><span class="job-title">Digital Marketing Executive</span><span class="job-co">Upower Group</span></div>
           <div class="job-date">2023</div>
           <ul>
-            <li>Generalist marketing role across the group: video, design, web, copy, ads, SEO web content, podcast setup and events.</li>
+            <li>Managed a 3-person marketing team (video, design, web, content) in a generalist role across the group: video, design, web, copy, ads, SEO web content, podcast setup and events.</li>
             <li>Contributed to CRM / e-commerce development, promotions, branding and affiliate systems.</li>
             <li>Marketing for UMIT (fingerprint biometrics) and branding design for One Sky, a social app for coaches.</li>
             <li>Reported outcomes for UMIT (company-reported): 400% revenue growth within three months; 300+ users in the first week; 50+ training partners.</li>
@@ -961,8 +969,8 @@
       <section aria-labelledby="s-skills">
         <h2 id="s-skills"><span class="no">04</span>Skills &amp; Stack</h2>
         <div class="skill-row"><div class="skill-cat">Core</div><div class="skill-items">Social media strategy &middot; Social Media Marketing &middot; Content Marketing &middot; Performance Marketing &middot; Paid Campaigns (Meta Ads, Facebook Ads, LinkedIn Ads, Reddit Ads) &middot; Google Ads (Search keyword campaigns, YouTube video ads, click campaigns for real-estate sales clients) &middot; Google Analytics 4 (GA4) &mdash; traffic reporting via Google Analytics (accounts owned by client/employer) &middot; Google Tag Manager &middot; Email Marketing &middot; SEO &middot; Brand Marketing &middot; Trade Marketing &middot; Media Planning &middot; KOL / Influencer Marketing &middot; Marketing Automation &middot; WordPress / Elementor / Webflow / Unbounce &middot; Cloudflare, cPanel &middot; Photoshop, Lightroom &middot; Microsoft Word, Microsoft Excel, Microsoft PowerPoint</div></div>
-        <div class="skill-row"><div class="skill-cat">Working</div><div class="skill-items">Video production &mdash; filming, editing, short-form &middot; CapCut, Premiere Pro &middot; Illustrator, Figma, Canva &middot; AI-assisted content (ChatGPT, Midjourney, Runway) &middot; AI tools: Claude, Gemini, Codex, Muse &middot; Prompt engineering &middot; n8n + Claude automation pipelines &middot; AI product building (Lovable, Supabase, Vercel) &mdash; shipped TiaJobs, Agent Hub &amp; Webcook (live)</div></div>
-        <div class="skill-row"><div class="skill-cat">Learning</div><div class="skill-items">Growth marketing automation (working prototype) &middot; Code-based web development &middot; Kotlin (personal Android app)</div></div>
+        <div class="skill-row"><div class="skill-cat">Working</div><div class="skill-items">Video production &mdash; filming, editing, short-form &middot; CapCut, Premiere Pro &middot; Illustrator, Figma, Canva &middot; AI-assisted content (ChatGPT, Midjourney, Runway) &middot; AI tools: Claude, Gemini, Codex, Muse &middot; Prompt engineering &middot; n8n + Claude automation pipelines (live: 14-node job-hunt alerts workflow) &middot; AI product building (Lovable, Supabase, Vercel) &mdash; shipped TiaJobs, Agent Hub &amp; Webcook (live)</div></div>
+        <div class="skill-row"><div class="skill-cat">Learning</div><div class="skill-items">GA4 &middot; Google Tag Manager &middot; Looker Studio &mdash; in progress (measurement live on dommakes.com &amp; TiaJobs; case study to follow) &middot; Code-based web development &middot; Kotlin (personal Android app)</div></div>
         <div class="skill-row"><div class="skill-cat">Soft Skills</div><div class="skill-items">Team leadership &middot; Client consultation &amp; account management &middot; Cross-functional collaboration &middot; Project coordination</div></div>
       </section>
 
@@ -981,7 +989,7 @@
             <div class="edu-item"><div class="t">Japanese Language Studies</div><div class="d">Nagoya, Japan &middot; 2015 &ndash; 2017</div></div>
           </div>
           <div>
-            <div class="edu-item"><div class="t">English</div><div class="d">Working proficiency &mdash; professional experience in English</div></div>
+            <div class="edu-item"><div class="t">English</div><div class="d">Working proficiency &mdash; written: email, docs, chat; spoken: meetings in progress</div></div>
             <div class="edu-item"><div class="t">Japanese</div><div class="d">Conversational &mdash; two years of study and work in Nagoya</div></div>
             <div class="edu-item"><div class="t">Interests</div><div class="d">Music &middot; Photography &middot; Sports &middot; Technology &middot; Animals &middot; Travel &middot; Film</div></div>
           </div>
@@ -1004,7 +1012,7 @@
         </div>
       </section>
 
-      <p class="quote">&ldquo;I didn't graduate from a prestigious university, and I haven't worked at top corporations. What I bring is 7+ years of taking full responsibility for every project &mdash; measured only by the results and the real value I deliver to each team I work with, not by hollow titles.&rdquo;</p>
+      <p class="quote">&ldquo;What I bring is full ownership of every project &mdash; measured by results: cost per lead cut 75%, three AI products shipped live, teams of 5&ndash;8 led hands-on. Not by hollow titles.&rdquo;</p>
 
       <footer class="foot">
         <span>Nguyen Thien Huu &mdash; Digital Growth Marketer</span>
@@ -1645,12 +1653,12 @@
     telegram:  ['=MTO0ZnbllGa0VXdo9SZt5Cd', '==wM5QnduVWaoRXd1h2Ll1mL09yL6MHc0RHa'],
     linkedin:  ['=MTOn5WbvR2Lul2Lt92Yu4WakV2aulGb', '=MTOn5WbvR2Lul2Lt92Yu4WakV2aulGbuc3d39yL6MHc0RHa'],
     addr: {
-      en: ['==wQNNESgwCauFGaUBCaulmQgwyMxwUU', null],
+      en: ['==Qe0l2Qggmbp1EIph2Qg8GSgwCauFGaUBCaulmQ', null],
       vi: ['NNESuAFVgwCauFquhjGVggmbsOsQgwyMxwUU', null],
       jp: ['Jy77zEDTRhIvvr5tnf7jlPTMTGY69uZ5AC446yY5zO44kK44/K44zO44TO44Cib5zO44fO44BO448O44bO44AC449uZ5MKZ5xWY5p6757iL5ayL5+S65gO44KO44IO44ZO44', null]
     },
     loc: {
-      en: ['==Qe0l2Qggmbp1EIph2Qg8GSgwCauFGaUBCaulmQgwyMxwUU', null],
+      en: ['==Qe0l2Qggmbp1EIph2Qg8GSgwCauFGaUBCaulmQ', null],
       vi: ['o5WaNBSrDj2QgM5uhjEIuAFVgwCauFquhjGVggmbsOsQgwyMxwUU', null]
     }
   };
